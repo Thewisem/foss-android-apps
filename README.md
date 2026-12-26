@@ -49,6 +49,7 @@
 
 ## FOSS apps you should try available on fdroid
 
+- [Annapurna](https://github.com/ShashankS1011/Annapurna) - Offline-first, zero-tracker native Android family cookbook, 7-day meal planner, and hands-free kitchen assistant.
 |App|My personal description|
 |---|-----------------------|
 |Tachiyomi <sup>**[[Fdroid](https://www.f-droid.org/)]**</sup>  |Manga Reader|
